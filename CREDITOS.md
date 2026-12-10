@@ -1,10 +1,10 @@
-# Créditos das fotos (todas em domínio público ou CC0, com filtro de cor)
+# Créditos das fotos (todas CC0, sem filtro de cor)
 
-| Uso no site | Origem | Autor | Licença |
-|---|---|---|---|
-| Topo (maca) | https://commons.wikimedia.org/wiki/File:USMC-100831-M-2664B-015.jpg | Não informado (arquivo USMC) | Domínio público |
-| Pedras quentes e imagem de compartilhamento | https://www.rawpixel.com/image/5962683/free-public-domain-cc0-photo | Não informado | CC0 |
-| Liberação miofascial | https://www.rawpixel.com/image/5969862/massage-therapy | Não informado | CC0 |
-| Massagem relaxante | https://www.rawpixel.com/image/5904101/free-public-domain-cc0-photo | Não informado | CC0 |
-| Drenagem linfática | https://www.rawpixel.com/image/5912518/free-public-domain-cc0-photo | Não informado | CC0 |
-| Faixa final (velas) | https://commons.wikimedia.org/wiki/File:Home_at_Winter_(Unsplash).jpg | Sweta Meininger | CC0 |
+| Uso no site | Arquivos em img/ (.jpg e .webp) | Origem | Autor | Licença |
+|---|---|---|---|---|
+| Topo do site e imagem de compartilhamento | claro-topo-desktop, claro-topo-mobile, og-evo-care-v3.jpg | https://www.rawpixel.com/image/5949647/free-public-domain-cc0-photo | Não informado | CC0 |
+| Pedras quentes | claro-pedras | https://stocksnap.io/photo/spa-concept-ZCLKDUY2CZ | Healthy Living | CC0 |
+| Liberação miofascial | claro-miofascial | https://www.rawpixel.com/image/5969857/hands-doing-massage | Não informado | CC0 |
+| Massagem relaxante | claro-relaxante | https://www.rawpixel.com/image/5922511/photo-image-public-domain-people-free | Não informado | CC0 |
+| Drenagem linfática | claro-drenagem | https://www.rawpixel.com/image/5914469/photo-image-public-domain-people-free | Não informado | CC0 |
+| Faixa final (roupão e lavanda) | claro-faixa | https://www.rawpixel.com/image/5965106/photo-image-flower-public-domain-floral | Não informado | CC0 |
